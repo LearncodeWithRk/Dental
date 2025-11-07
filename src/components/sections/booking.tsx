@@ -29,10 +29,24 @@ const appointmentSchema = z.object({
 
 type AppointmentFormValues = z.infer<typeof appointmentSchema>;
 
+function BookingImage() {
+    const bookingImage = PlaceHolderImages.find(img => img.id === 'booking-doctors');
+    if (!bookingImage) return null;
+    return (
+        <Image 
+            src={bookingImage.imageUrl}
+            alt={bookingImage.description}
+            width={600}
+            height={600}
+            className="rounded-lg object-cover"
+            data-ai-hint={bookingImage.imageHint}
+        />
+    )
+}
+
 export default function Booking() {
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
-  const bookingImage = PlaceHolderImages.find(img => img.id === 'booking-doctors');
 
   const form = useForm<AppointmentFormValues>({
     resolver: zodResolver(appointmentSchema),
@@ -59,16 +73,7 @@ export default function Booking() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="hidden md:block">
-            {bookingImage && (
-              <Image 
-                src={bookingImage.imageUrl}
-                alt={bookingImage.description}
-                width={600}
-                height={600}
-                className="rounded-lg object-cover"
-                data-ai-hint={bookingImage.imageHint}
-              />
-            )}
+            <BookingImage />
           </div>
           <div className="bg-white p-8 md:p-12 rounded-lg shadow-lg">
             <div className="mb-8">

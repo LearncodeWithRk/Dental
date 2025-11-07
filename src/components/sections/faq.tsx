@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { Bot, Loader2 } from 'lucide-react';
 import { getFaqs } from '@/app/actions';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
@@ -36,7 +37,7 @@ function SubmitButton() {
 }
 
 export default function Faq() {
-  const [state, formAction] = useFormState(getFaqs, initialState);
+  const [state, formAction] = useActionState(getFaqs, initialState);
 
   return (
     <section id="faq" className="py-12 md:py-24 bg-background">

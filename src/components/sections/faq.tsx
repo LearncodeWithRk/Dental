@@ -1,104 +1,61 @@
-'use client';
+import { Star } from 'lucide-react';
+import Image from 'next/image';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { Card, CardContent } from '@/components/ui/card';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
-import { useActionState } from 'react';
-import { useFormStatus } from 'react-dom';
-import { Bot, Loader2 } from 'lucide-react';
-import { getFaqs } from '@/app/actions';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
+const testimonials = [
+  {
+    name: 'John Doe',
+    role: 'Patient',
+    avatarId: 'testimonial-patient',
+    rating: 5,
+    quote: "The care I received at Medica was exceptional. The doctors were attentive, and the facilities were top-notch. I felt genuinely cared for throughout my treatment. Highly recommended!",
+  },
+];
 
-const initialState = {
-  status: 'idle' as const,
-  message: '',
-  data: [
-    {
-      question: 'What should I do in a dental emergency?',
-      answer: 'If you have a dental emergency, it is important to see a dentist as soon as possible. Common dental emergencies include a broken tooth, a knocked-out tooth, or a severe toothache. In the meantime, you can rinse your mouth with warm water and apply a cold compress to the outside of your cheek to reduce swelling.',
-    },
-    {
-      question: 'How often should I see the dentist?',
-      answer: 'For most people, it is recommended to see a dentist for a check-up and cleaning every six months. However, your dentist may recommend more frequent visits depending on your oral health needs.',
-    },
-  ],
-};
-
-function SubmitButton() {
-  const { pending } = useFormStatus();
-  return (
-    <Button type="submit" disabled={pending}>
-      {pending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Bot className="mr-2 h-4 w-4" />}
-      Generate FAQ
-    </Button>
-  );
-}
-
-export default function Faq() {
-  const [state, formAction] = useActionState(getFaqs, initialState);
+export default function Testimonials() {
+  const patientImage = PlaceHolderImages.find(img => img.id === 'testimonial-patient');
 
   return (
-    <section id="faq" className="py-12 md:py-24 bg-background">
+    <section id="faq" className="py-12 md:py-24 bg-secondary text-secondary-foreground">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid md:grid-cols-3 gap-12">
-          <div className="md:col-span-1">
-            <h2 className="text-3xl md:text-4xl font-bold">Frequently Asked Questions</h2>
-            <p className="mt-4 text-foreground/70">
-              Have a question about a dental procedure? Use our AI-powered tool to get instant answers.
-            </p>
-            <Card className="mt-8">
-              <CardHeader>
-                <CardTitle className="text-lg">AI FAQ Generator</CardTitle>
-                <CardDescription>Enter a topic to generate FAQs.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <form action={formAction} className="space-y-4">
-                  <div>
-                    <Label htmlFor="topic">Dental Topic</Label>
-                    <Input id="topic" name="topic" placeholder="e.g., Teeth Whitening" className="mt-1" />
-                  </div>
-                  <SubmitButton />
-                  {state.status === 'error' && state.message && (
-                    <p className="text-sm font-medium text-destructive mt-2">{state.message}</p>
-                  )}
-                </form>
-              </CardContent>
-            </Card>
+        <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+             <p className="text-sm font-semibold text-primary tracking-widest uppercase">Testimonials</p>
+             <h2 className="text-3xl md:text-4xl font-bold mt-2 text-white">Real Patients, Real Stories, And Our Achievements</h2>
+             <p className="mt-4 text-white/70">
+                Hear from our patients about their experiences and see why they trust us with their health.
+             </p>
           </div>
-          <div className="md:col-span-2">
-            {state.status === 'success' && state.data && state.data.length > 0 ? (
-              <Accordion type="single" collapsible className="w-full">
-                {state.data.map((item, index) => (
-                  <AccordionItem value={`item-${index}`} key={index}>
-                    <AccordionTrigger>{item.question}</AccordionTrigger>
-                    <AccordionContent className="prose prose-sm max-w-none text-foreground/80">
-                      {item.answer}
-                    </AccordionContent>
-                  </AccordionItem>
-                ))}
-              </Accordion>
-            ) : (
-              <Accordion type="single" collapsible className="w-full">
-                {initialState.data.map((item, index) => (
-                  <AccordionItem value={`item-${index}`} key={index}>
-                    <AccordionTrigger>{item.question}</AccordionTrigger>
-                    <AccordionContent className="prose prose-sm max-w-none text-foreground/80">
-                      {item.answer}
-                    </AccordionContent>
-                  </AccordionItem>
-                ))}
-              </Accordion>
-            )}
-            
-            {state.status === 'error' && state.message && state.data === undefined && (
-              <Alert variant="destructive">
-                <Bot className="h-4 w-4" />
-                <AlertTitle>Generation Failed</AlertTitle>
-                <AlertDescription>{state.message}</AlertDescription>
-              </Alert>
-            )}
+          <div>
+            {testimonials.map((testimonial, index) => (
+              <Card key={index} className="bg-card/10 border-primary/20 backdrop-blur-sm">
+                <CardContent className="p-8">
+                  <div className="flex mb-4">
+                    {[...Array(5)].map((_, i) => (
+                      <Star
+                        key={i}
+                        className={`h-5 w-5 ${i < testimonial.rating ? 'text-yellow-400 fill-yellow-400' : 'text-gray-400'}`}
+                      />
+                    ))}
+                  </div>
+                  <p className="text-lg italic text-white/90">"{testimonial.quote}"</p>
+                  <div className="flex items-center mt-6">
+                    {patientImage && (
+                        <Avatar className="h-14 w-14 mr-4">
+                            <AvatarImage src={patientImage.imageUrl} alt={testimonial.name} data-ai-hint={patientImage.imageHint} />
+                            <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
+                        </Avatar>
+                    )}
+                    <div>
+                      <p className="font-semibold text-white">{testimonial.name}</p>
+                      <p className="text-sm text-white/70">{testimonial.role}</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </div>

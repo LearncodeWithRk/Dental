@@ -4,7 +4,7 @@ import Hero from '@/components/sections/hero';
 import Services from '@/components/sections/services';
 import Dentists from '@/components/sections/dentists';
 import Booking from '@/components/sections/booking';
-import Faq from '@/components/sections/faq';
+import Testimonials from '@/components/sections/faq';
 import ChatWidget from '@/components/chat-widget';
 
 export default function Home() {
@@ -15,8 +15,8 @@ export default function Home() {
         <Hero />
         <Services />
         <Dentists />
+        <Testimonials />
         <Booking />
-        <Faq />
       </main>
       <Footer />
       <ChatWidget />

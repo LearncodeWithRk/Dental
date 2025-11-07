@@ -1,73 +1,86 @@
 import {
-  Baby,
-  ShieldAlert,
-  Smile,
-  Sparkles,
-  Sun,
+  HeartPulse,
+  Stethoscope,
+  Bone,
+  FlaskConical,
+  Activity,
+  Syringe,
+  Pill,
+  Microscope,
   Facebook,
   Twitter,
   Instagram,
+  Linkedin,
 } from 'lucide-react';
-import { ImplantIcon } from '@/components/icons/implant-icon';
 
 export const navLinks = [
   { href: '#services', label: 'Services' },
-  { href: '#dentists', label: 'Our Dentists' },
-  { href: '#faq', label: 'FAQ' },
+  { href: '#dentists', label: 'Doctors' },
+  { href: '#faq', label: 'Testimonials' },
   { href: '#contact', label: 'Contact' },
 ];
 
 export const services = [
   {
-    title: 'Teeth Cleaning',
-    description: 'Professional cleaning to remove plaque and tartar, keeping your teeth and gums healthy.',
-    icon: Sparkles,
+    title: 'Diagnostics',
+    description: 'Advanced imaging and laboratory tests for accurate diagnoses.',
+    icon: HeartPulse,
   },
   {
-    title: 'Teeth Whitening',
-    description: 'Brighten your smile with our safe and effective in-office or take-home whitening treatments.',
-    icon: Sun,
+    title: 'Cardiology',
+    description: 'Expert care for heart conditions and cardiovascular health.',
+    icon: Stethoscope,
   },
   {
-    title: 'Dental Implants',
-    description: 'A permanent solution for missing teeth that looks and feels natural.',
-    icon: ImplantIcon,
+    title: 'Orthopedics',
+    description: 'Treatment for bones, joints, ligaments, tendons, and muscles.',
+    icon: Bone,
   },
   {
-    title: 'Root Canal Therapy',
-    description: 'Relieve pain and save your natural tooth with our expert root canal procedures.',
-    icon: ShieldAlert,
+    title: 'Laboratory',
+    description: 'Comprehensive lab services for precise and timely results.',
+    icon: FlaskConical,
+  },
+    {
+    title: 'Neurology',
+    description: 'Specialized care for disorders of the nervous system.',
+    icon: Activity,
   },
   {
-    title: 'Orthodontics',
-    description: 'Straighten your teeth and improve your bite with modern braces or clear aligners.',
-    icon: Smile,
+    title: 'Vaccine',
+    description: 'Preventive immunizations for all ages to protect your health.',
+    icon: Syringe,
   },
   {
-    title: 'Pediatric Dentistry',
-    description: 'Gentle and friendly dental care for children of all ages, ensuring a positive experience.',
-    icon: Baby,
+    title: 'Pharmacy',
+    description: 'Convenient access to medications and expert pharmaceutical advice.',
+    icon: Pill,
+  },
+  {
+    title: 'MRI',
+    description: 'Detailed imaging services for accurate diagnosis and treatment planning.',
+    icon: Microscope,
   },
 ];
 
-export const dentists = [
+export const doctors = [
   {
     name: 'Dr. Evelyn Reed',
-    specialization: 'General & Cosmetic Dentistry',
+    specialization: 'Cardiologist',
     bio: 'Dr. Reed is dedicated to providing comprehensive dental care with a focus on creating beautiful, healthy smiles. She is a graduate of the University of Pennsylvania School of Dental Medicine.',
-    imageId: 'dentist-1',
+    imageId: 'doctor-1',
   },
   {
     name: 'Dr. Samuel Chen',
-    specialization: 'Orthodontics',
+    specialization: 'Neurologist',
     bio: 'Dr. Chen specializes in correcting misaligned teeth and jaws. He uses the latest technology to provide comfortable and efficient orthodontic treatment for both adults and children.',
-    imageId: 'dentist-2',
+    imageId: 'doctor-2',
   },
   {
     name: 'Dr. Maria Garcia',
-    specialization: 'Pediatric Dentistry',
+    specialization: 'Pediatrician',
     bio: 'With a warm and patient approach, Dr. Garcia makes dental visits a fun and stress-free experience for kids. She is passionate about educating families on lifelong oral health.',
-    imageId: 'dentist-3',
+    imageId: 'doctor-3',
   },
 ];
 
@@ -90,4 +103,5 @@ export const socialLinks = [
   { name: 'Facebook', icon: Facebook, href: '#' },
   { name: 'Twitter', icon: Twitter, href: '#' },
   { name: 'Instagram', icon: Instagram, href: '#' },
+  { name: 'Linkedin', icon: Linkedin, href: '#' },
 ];

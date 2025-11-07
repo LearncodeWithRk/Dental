@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import { doctors } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '../ui/button';
 import Link from 'next/link';
@@ -12,7 +11,7 @@ export default function Dentists() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-2xl mx-auto mb-10 md:mb-16">
           <p className="text-sm font-semibold text-primary tracking-widest uppercase">Our Team</p>
-          <h2 className="text-3xl md:text-4xl font-bold mt-2">Highly Qualified Team</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mt-2">Meet Our Expert Dentists</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {doctors.map((doctor) => {
@@ -46,7 +45,7 @@ export default function Dentists() {
         </div>
         <div className='text-center mt-12'>
           <Button asChild size="lg">
-            <Link href="#">View All Doctors</Link>
+            <Link href="#">View All Dentists</Link>
           </Button>
         </div>
       </div>

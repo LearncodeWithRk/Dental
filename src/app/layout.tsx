@@ -11,8 +11,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Medica - Medical & Health Care Services',
-  description: 'World class patient facilities designed for you.',
+  title: 'DentaCare - Your Smile, Our Priority',
+  description: 'World class dental facilities designed for you.',
 };
 
 export default function RootLayout({

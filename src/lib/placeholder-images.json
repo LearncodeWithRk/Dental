@@ -2,39 +2,39 @@
   "placeholderImages": [
     {
       "id": "hero-doctor",
-      "description": "A friendly female doctor smiling.",
-      "imageUrl": "https://images.unsplash.com/photo-1591046637513-a7d0caa5f9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkb2N0b3IlMjBzbWlsaW5nfGVufDB8fHx8MTc2MjUxODQ5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "doctor smiling"
+      "description": "A friendly female dentist smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxGZW1hbGUlMjBkZW50aXN0JTIwc21pbGluZ3xlbnwwfHx8fDE3NjI4NTAyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist smiling"
     },
     {
       "id": "doctor-1",
-      "description": "Portrait of Dr. Evelyn Reed.",
-      "imageUrl": "https://images.unsplash.com/photo-1612349316228-5942a9b489c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2N0b3IlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI1MTc5MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "doctor portrait"
+      "description": "Portrait of Dr. Evelyn Reed, a female dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da60710?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMGZlbWFsZSUyMGRlbnRpc3R8ZW58MHx8fHwxNzYyODUwMzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist portrait"
     },
     {
       "id": "doctor-2",
-      "description": "Portrait of Dr. Samuel Chen.",
-      "imageUrl": "https://images.unsplash.com/photo-1650803075918-efbee311735d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZW50aXN0JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyNDY4OTAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Portrait of Dr. Samuel Chen, a male dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1596244499033-0391d4bf1d8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMG1hbGUlMjBkZW50aXN0fGVufDB8fHx8MTc2Mjg1MDM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dentist portrait"
     },
     {
       "id": "doctor-3",
-      "description": "Portrait of Dr. Maria Garcia.",
-      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjQ1ODcyOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woman portrait"
+      "description": "Portrait of Dr. Maria Garcia, a female pediatric dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1606812894174-47406f4f4b93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMGZlbWFsZSUyMHBlZGlhdHJpYyUyMGRlbnRpc3R8ZW58MHx8fHwxNzYyODUwNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pediatric dentist"
     },
     {
       "id": "booking-doctors",
-      "description": "A group of three friendly doctors.",
-      "imageUrl": "https://images.unsplash.com/photo-1701058666111-14219d2d91fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkb2N0b3JzJTIwZ3JvdXB8ZW58MHx8fHwxNzYyNTIwODM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "doctors group"
+      "description": "A female dentist examining a patient's teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1617393479109-c45426189b43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50aXN0JTIwZXhhbWluaW5nJTIwcGF0aWVudCUyMHJvb218ZW58MHx8fHwxNzYyODUwNTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist examining"
     },
     {
       "id": "testimonial-patient",
-      "description": "An elderly patient smiling.",
-      "imageUrl": "https://images.unsplash.com/photo-1654823520592-ac35df78f018?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYXRpZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyNTE1MDQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "patient portrait"
+      "description": "A happy patient smiling, showing their teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1610696894472-c2c545b7367c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHBhdGllbnQlMjBzbWlsaW5nfGVufDB8fHx8MTc2Mjg1MDU4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy patient"
     }
   ]
 }

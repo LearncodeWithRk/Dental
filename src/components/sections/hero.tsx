@@ -4,39 +4,44 @@ import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Hero() {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-doctor');
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-dental-care');
 
   return (
-    <section className="relative h-[600px] md:h-[700px] w-full">
-        {heroImage && (
-            <Image
+    <section className="bg-muted/30">
+      <div className="container mx-auto px-4 md:px-6 py-12 md:py-24">
+        <div className="grid md:grid-cols-2 gap-8 items-center">
+          <div className="space-y-4">
+            <h1 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight uppercase text-secondary">
+              Professional Dental Care
+            </h1>
+            <p className="mt-4 text-lg text-muted-foreground">
+              We provide top-quality dental services to ensure your smile is
+              healthy and bright. Our experienced team uses the latest
+              technology to offer you the best care.
+            </p>
+            <div className="mt-6 flex gap-4">
+              <Button size="lg" asChild>
+                <Link href="#services">Our Services</Link>
+              </Button>
+              <Button size="lg" variant="outline">
+                Read More
+              </Button>
+            </div>
+          </div>
+          <div className="relative h-80 md:h-96">
+            {heroImage && (
+              <Image
                 src={heroImage.imageUrl}
                 alt={heroImage.description}
                 fill
-                className="object-cover object-center"
+                className="object-cover rounded-lg shadow-lg"
                 priority
                 data-ai-hint={heroImage.imageHint}
-            />
-        )}
-        <div className="absolute inset-0 bg-black/30" />
-        <div className="relative container mx-auto px-4 md:px-6 h-full flex items-center">
-             <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div></div>
-                <div className="bg-primary/90 p-8 rounded-lg text-primary-foreground">
-                    <h1 className="text-3xl md:text-4xl font-bold tracking-tight leading-tight uppercase">
-                        Professional Dental Care
-                    </h1>
-                    <p className="mt-4 text-base">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                    </p>
-                    <div className="mt-6">
-                        <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-primary">
-                        Read More
-                        </Button>
-                    </div>
-                </div>
-             </div>
+              />
+            )}
+          </div>
         </div>
+      </div>
     </section>
   );
 }

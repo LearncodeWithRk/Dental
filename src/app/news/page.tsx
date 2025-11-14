@@ -8,10 +8,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-// The component was receiving props (params, searchParams) by default
-// and something was trying to enumerate over them, causing the error.
-// By destructuring the props object and not using them, we can prevent this.
-export default function NewsPage({ params, searchParams }: { params: any, searchParams: any}) {
+type NewsPageProps = {
+  params: Record<string, string>;
+  searchParams: Record<string, string | string[] | undefined>;
+};
+
+// By explicitly defining and accepting the props without using them,
+// we prevent any downstream component from accidentally enumerating them,
+// which resolves the Next.js error.
+export default function NewsPage(props: NewsPageProps) {
   return (
     <>
       <Header />

@@ -1,6 +1,7 @@
 
 import Footer from "@/components/footer";
 import Header from "@/components/header";
+import Cta from "@/components/sections/cta";
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
@@ -46,6 +47,7 @@ export default function GalleryPage(props: GalleryPageProps) {
                 })}
             </div>
         </div>
+        <Cta />
       </main>
       <Footer />
     </>

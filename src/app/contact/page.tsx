@@ -1,6 +1,7 @@
 
 import Footer from "@/components/footer";
 import Header from "@/components/header";
+import Cta from "@/components/sections/cta";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -32,6 +33,7 @@ export default function ContactPage(props: ContactPageProps) {
             </div>
           </div>
         </div>
+        <Cta />
       </main>
       <Footer />
     </>

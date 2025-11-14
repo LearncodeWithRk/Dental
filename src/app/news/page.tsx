@@ -8,6 +8,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import Cta from "@/components/sections/cta";
 
 // We are defining and accepting the props but not using them.
 // This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
@@ -59,6 +60,7 @@ export default function NewsPage(props: NewsPageProps) {
             })}
           </div>
         </div>
+        <Cta />
       </main>
       <Footer />
     </>

@@ -2,6 +2,7 @@
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import AboutSection from "@/components/sections/about";
+import Cta from "@/components/sections/cta";
 import Dentists from "@/components/sections/dentists";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import Image from "next/image";
@@ -36,6 +37,7 @@ export default function AboutPage(props: AboutPageProps) {
         </div>
         <AboutSection />
         <Dentists />
+        <Cta />
       </main>
       <Footer />
     </>

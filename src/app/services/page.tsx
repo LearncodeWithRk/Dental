@@ -1,6 +1,7 @@
 
 import Footer from "@/components/footer";
 import Header from "@/components/header";
+import Cta from "@/components/sections/cta";
 import ServicesSection from "@/components/sections/services";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import Image from "next/image";
@@ -34,6 +35,7 @@ export default function ServicesPage(props: ServicesPageProps) {
           </div>
         </div>
         <ServicesSection />
+        <Cta />
       </main>
       <Footer />
     </>

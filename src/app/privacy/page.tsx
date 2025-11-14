@@ -1,6 +1,7 @@
 
 import Footer from "@/components/footer";
 import Header from "@/components/header";
+import Cta from "@/components/sections/cta";
 
 // We are defining and accepting the props but not using them.
 // This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
@@ -35,6 +36,7 @@ export default function PrivacyPolicyPage(props: PrivacyPolicyPageProps) {
             </div>
           </div>
         </div>
+        <Cta />
       </main>
       <Footer />
     </>

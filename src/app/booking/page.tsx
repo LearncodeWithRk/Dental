@@ -16,6 +16,7 @@ import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
 import { services } from '@/lib/data';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import Cta from '@/components/sections/cta';
 
 export default function BookingPage() {
   const [name, setName] = useState('');
@@ -167,6 +168,7 @@ export default function BookingPage() {
             </div>
           </div>
         </div>
+        <Cta />
       </main>
       <Footer />
     </>

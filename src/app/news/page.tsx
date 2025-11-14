@@ -1,3 +1,4 @@
+
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import { newsArticles } from "@/lib/data";
@@ -8,14 +9,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
+// We are defining and accepting the props but not using them.
+// This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
 type NewsPageProps = {
   params: Record<string, string>;
   searchParams: Record<string, string | string[] | undefined>;
 };
-
-// By explicitly defining and accepting the props without using them,
-// we prevent any downstream component from accidentally enumerating them,
-// which resolves the Next.js error.
 export default function NewsPage(props: NewsPageProps) {
   return (
     <>

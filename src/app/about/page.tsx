@@ -1,9 +1,16 @@
+
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import AboutSection from "@/components/sections/about";
 import Dentists from "@/components/sections/dentists";
 
-export default function AboutPage() {
+// We are defining and accepting the props but not using them.
+// This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
+type AboutPageProps = {
+  params: Record<string, string>;
+  searchParams: Record<string, string | string[] | undefined>;
+};
+export default function AboutPage(props: AboutPageProps) {
   return (
     <>
       <Header />

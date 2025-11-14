@@ -1,3 +1,4 @@
+
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import Image from "next/image";
@@ -15,7 +16,13 @@ const galleryImages = [
     'news-3'
 ];
 
-export default function GalleryPage() {
+// We are defining and accepting the props but not using them.
+// This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
+type GalleryPageProps = {
+  params: Record<string, string>;
+  searchParams: Record<string, string | string[] | undefined>;
+};
+export default function GalleryPage(props: GalleryPageProps) {
   return (
     <>
       <Header />

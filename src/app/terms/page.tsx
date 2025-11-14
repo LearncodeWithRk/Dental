@@ -1,7 +1,14 @@
+
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 
-export default function TermsOfServicePage() {
+// We are defining and accepting the props but not using them.
+// This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
+type TermsOfServicePageProps = {
+  params: Record<string, string>;
+  searchParams: Record<string, string | string[] | undefined>;
+};
+export default function TermsOfServicePage(props: TermsOfServicePageProps) {
   return (
     <>
       <Header />
@@ -23,7 +30,7 @@ export default function TermsOfServicePage() {
               <p>In no event shall TRUSMILE or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on TRUSMILE's website.</p>
               
               <h2 className="text-2xl font-bold text-secondary mt-6">5. Governing Law</h2>
-              <p>These terms and conditions are governed by and construed in accordance with the laws of New York and you irrevocably submit to the exclusive jurisdiction of the courts in that State or location.</p>
+              <p>These terms and conditions are governed by and construed in accordance with the laws of New York and you irrevocably submit to the aexclusive jurisdiction of the courts in that State or location.</p>
             </div>
           </div>
         </div>

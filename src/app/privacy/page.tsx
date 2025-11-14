@@ -1,7 +1,14 @@
+
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 
-export default function PrivacyPolicyPage() {
+// We are defining and accepting the props but not using them.
+// This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
+type PrivacyPolicyPageProps = {
+  params: Record<string, string>;
+  searchParams: Record<string, string | string[] | undefined>;
+};
+export default function PrivacyPolicyPage(props: PrivacyPolicyPageProps) {
   return (
     <>
       <Header />

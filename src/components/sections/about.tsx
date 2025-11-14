@@ -2,48 +2,47 @@ import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "../ui/button";
 import Link from "next/link";
+import { PlayCircle } from "lucide-react";
+import Logo from "../logo";
 
 export default function About() {
     const aboutImage = PlaceHolderImages.find(img => img.id === 'about-patient-care');
     
     return (
-        <section id="about" className="py-16 md:py-24 bg-background">
+        <section id="about" className="py-16 md:py-24 bg-white">
             <div className="container mx-auto px-4 md:px-6">
                 <div className="grid md:grid-cols-2 gap-12 items-center">
-                    <div className="relative">
+                    <div>
+                        <p className="text-primary font-semibold mb-2">Friendly & Modern</p>
+                        <h2 className="text-4xl md:text-5xl font-bold text-secondary leading-tight">The Bright DIGITAL &<br /> Physical Smiles</h2>
+                        <p className="mt-6 text-muted-foreground text-lg">
+                            We provide advanced digital and physical dental solutions. Our expert team is dedicated to delivering top-tier care, ensuring your smile is both beautiful and healthy. We are committed to offering our patients great dentistry in a caring and gentle way.
+                        </p>
+                        <div className="mt-8 flex items-center gap-6">
+                            <Button asChild size="lg" className="bg-teal-500 hover:bg-teal-600">
+                                <Link href="/about">Get Started</Link>
+                            </Button>
+                            <div className="flex items-center gap-2">
+                                <Logo className="h-8"/>
+                                <span className="font-semibold text-secondary">Dentistry is Ours</span>
+                            </div>
+                        </div>
+                    </div>
+                     <div className="relative group">
                         {aboutImage && (
                             <Image
                                 src={aboutImage.imageUrl}
                                 alt={aboutImage.description}
-                                width={500}
-                                height={500}
-                                className="rounded-full object-cover aspect-square mx-auto"
+                                width={600}
+                                height={400}
+                                className="rounded-xl object-cover aspect-video"
                                 data-ai-hint={aboutImage.imageHint}
                             />
                         )}
-                         <div className="absolute inset-0 -z-10">
-                            <div className="absolute left-0 top-0 h-48 w-48 bg-blue-100/50 rounded-full blur-2xl"></div>
-                            <div className="absolute right-10 bottom-10 h-48 w-48 bg-teal-100/50 rounded-full blur-2xl"></div>
+                        <div className="absolute inset-0 bg-black/20 rounded-xl flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <PlayCircle className="h-20 w-20 text-white/80" />
                         </div>
-                         <div className="absolute -left-10 -bottom-10 w-48 h-48 -z-10">
-                            <div className="grid grid-cols-10 gap-2">
-                                {Array.from({ length: 100 }).map((_, i) => (
-                                    <div key={i} className="w-2 h-2 bg-primary/20 rounded-full"></div>
-                                ))}
-                            </div>
-                        </div>
-                    </div>
-                     <div>
-                        <h2 className="text-3xl md:text-4xl font-bold text-secondary">We Care For Your Dental Health</h2>
-                        <p className="mt-4 text-muted-foreground">
-                            We will probably instruct and teach the exceptionally imperative estimation of oral wellbeing and what every single patient can do to keep his or her teeth solid during their lifetime. We are committed to offering our patients great dentistry in a minding and delicate way.
-                        </p>
-                        <p className="mt-4 text-muted-foreground">
-                            Our best-in-class dental innovation, and in particular our proceeding with an expert training program for every one of the individuals from our dental group has a noteworthy influence in achieving that objective.
-                        </p>
-                        <Button asChild className="mt-6" size="lg">
-                            <Link href="/about">Read More</Link>
-                        </Button>
+                        <div className="absolute -inset-2 border-2 border-teal-500/50 rounded-xl -z-10 transform rotate-2"></div>
                     </div>
                 </div>
 

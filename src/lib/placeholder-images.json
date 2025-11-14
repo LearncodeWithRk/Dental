@@ -15,7 +15,7 @@
     {
       "id": "doctor-1",
       "description": "Portrait of Dr. Hanna Cover, a female dentist.",
-      "imageUrl": "https://res.cloudinary.com/learncodewithrk/image/upload/v1763106829/Website%20assest/doctor_dental_hnrnlh.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1740410643780-883b33ee1b86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZW50YWwlMjBkb2N0b3J8ZW58MHx8fHwxNzYzMTA5MTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "female dentist"
     },
     {
@@ -81,7 +81,7 @@
     {
       "id": "about-header",
       "description": "A modern and clean dental clinic reception area.",
-      "imageUrl": "https://res.cloudinary.com/learncodewithrk/image/upload/v1763109558/Website%20assest/pexels-karola-g-6627462_ery4p5.jpg",
+      "imageUrl": "https://res_cloudinary_com/learncodewithrk/image/upload/v1763109558/Website%20assest/pexels-karola-g-6627462_ery4p5.jpg",
       "imageHint": "dental clinic"
     }
   ]

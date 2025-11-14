@@ -24,14 +24,24 @@ type GalleryPageProps = {
   searchParams: Record<string, string | string[] | undefined>;
 };
 export default function GalleryPage(props: GalleryPageProps) {
+  const headerImage = PlaceHolderImages.find(img => img.id === 'about-header');
   return (
     <>
       <Header />
       <main>
-        <div className="py-12 md:py-24 bg-background">
-          <div className="container mx-auto px-4 md:px-6 text-center">
-            <h1 className="text-4xl md:text-6xl font-bold text-secondary">Before & After Gallery</h1>
-            <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">See the amazing transformations of our happy patients.</p>
+        <div className="relative py-12 md:py-24 bg-secondary text-white">
+          {headerImage && (
+            <Image
+              src={headerImage.imageUrl}
+              alt={headerImage.description}
+              fill
+              className="object-cover opacity-20"
+              data-ai-hint={headerImage.imageHint}
+            />
+          )}
+          <div className="relative container mx-auto px-4 md:px-6 text-center">
+            <h1 className="text-4xl md:text-6xl font-bold">Before & After Gallery</h1>
+            <p className="mt-4 max-w-3xl mx-auto text-lg text-white/80">See the amazing transformations of our happy patients.</p>
           </div>
         </div>
         <div className="container mx-auto px-4 md:px-6 py-12">

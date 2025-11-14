@@ -14,7 +14,10 @@ const galleryImages = [
     'about-patient-care',
     'news-1',
     'news-2',
-    'news-3'
+    'news-3',
+    'gallery-1',
+    'gallery-2',
+    'gallery-3'
 ];
 
 // We are defining and accepting the props but not using them.

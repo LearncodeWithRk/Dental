@@ -83,6 +83,24 @@
       "description": "A modern and clean dental clinic reception area.",
       "imageUrl": "https://res.cloudinary.com/learncodewithrk/image/upload/v1763109558/Website%20assest/pexels-karola-g-6627462_ery4p5.jpg",
       "imageHint": "dental clinic"
+    },
+    {
+      "id": "gallery-1",
+      "description": "A dental professional examining a patient's teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1669142742575-feed7bff9f9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZW50YWwlMjBleGFtfGVufDB8fHx8MTc2MzExMzM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental exam"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A close-up of a perfect, bright smile.",
+      "imageUrl": "https://images.unsplash.com/photo-1747359636888-61a111176569?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyZmVjdCUyMHNtaWxlfGVufDB8fHx8MTc2MzEwNzA5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfect smile"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A dental clinic's modern equipment.",
+      "imageUrl": "https://images.unsplash.com/photo-1758205307783-f31fe8499814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZW50YWwlMjBlcXVpcG1lbnR8ZW58MHx8fHwxNzYzMDI1OTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental equipment"
     }
   ]
 }

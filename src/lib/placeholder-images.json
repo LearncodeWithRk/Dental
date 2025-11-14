@@ -81,7 +81,7 @@
     {
       "id": "about-header",
       "description": "A modern and clean dental clinic reception area.",
-      "imageUrl": "https://res_cloudinary_com/learncodewithrk/image/upload/v1763109558/Website%20assest/pexels-karola-g-6627462_ery4p5.jpg",
+      "imageUrl": "https://res.cloudinary.com/learncodewithrk/image/upload/v1763109558/Website%20assest/pexels-karola-g-6627462_ery4p5.jpg",
       "imageHint": "dental clinic"
     }
   ]

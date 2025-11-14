@@ -38,14 +38,14 @@ export default function Hero() {
                     </div>
                     <ArrowRight className="h-6 w-6 ml-auto text-white/50" />
                 </div>
-                <div className="p-6 flex items-center gap-4">
+                <Link href="https://api.whatsapp.com/send?phone=919599695872&text=I'd%20like%20to%20book%20a%20dental%20service." target="_blank" className="p-6 flex items-center gap-4 hover:bg-white/10 transition-colors">
                     <Calendar className="h-10 w-10 text-primary" />
                     <div>
                         <h3 className="font-bold text-lg">Book an Appointment</h3>
                         <p className="text-sm text-white/80">Schedule your visit</p>
                     </div>
                      <ArrowRight className="h-6 w-6 ml-auto text-white/50" />
-                </div>
+                </Link>
                 <div className="p-6 flex items-center gap-4">
                     <Phone className="h-10 w-10 text-primary" />
                     <div>

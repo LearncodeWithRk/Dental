@@ -17,7 +17,12 @@ const galleryImages = [
     'news-3',
     'gallery-1',
     'gallery-2',
-    'gallery-3'
+    'gallery-3',
+    'gallery-4',
+    'gallery-5',
+    'gallery-6',
+    'gallery-7',
+    'gallery-8',
 ];
 
 // We are defining and accepting the props but not using them.

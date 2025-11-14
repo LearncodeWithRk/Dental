@@ -11,7 +11,7 @@ import { ArrowRight } from "lucide-react";
 // The component was receiving props (params, searchParams) by default
 // and something was trying to enumerate over them, causing the error.
 // By destructuring the props object and not using them, we can prevent this.
-export default function NewsPage({}: {} ) {
+export default function NewsPage({ params, searchParams }: { params: any, searchParams: any}) {
   return (
     <>
       <Header />

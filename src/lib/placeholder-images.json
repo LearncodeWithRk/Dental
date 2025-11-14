@@ -71,6 +71,12 @@
       "description": "A smiling female patient in a dental chair.",
       "imageUrl": "https://images.unsplash.com/photo-1512484776495-a09d92e87c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHBhdGllbnQlMjBpbiUyMGRlbnRhbCUyMGNoYWlyfGVufDB8fHx8MTc2MzQ0ODU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "happy patient"
+    },
+    {
+      "id": "cta-background",
+      "description": "A modern and clean dental clinic reception area.",
+      "imageUrl": "https://images.unsplash.com/photo-1579684385127-6c1d739e8027?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBjbGluaWN8ZW58MHx8fHwxNzYzNTYxMjU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental clinic"
     }
   ]
 }

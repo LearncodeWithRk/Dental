@@ -4,6 +4,7 @@ import About from '@/components/sections/about';
 import Services from '@/components/sections/services';
 import Dentists from '@/components/sections/dentists';
 import Faq from '@/components/sections/faq';
+import Cta from '@/components/sections/cta';
 
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
         <Services />
         <Dentists />
         <Faq />
+        <Cta />
       </main>
     </div>
   );

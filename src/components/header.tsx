@@ -66,7 +66,7 @@ export default function Header() {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent>
                     {link.subLinks.map(subLink => (
-                         <DropdownMenuItem key={subLink.label} asChild>
+                         <DropdownMenuItem key={subLink.href} asChild>
                             <Link href={subLink.href}>{subLink.label}</Link>
                          </DropdownMenuItem>
                     ))}

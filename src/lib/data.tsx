@@ -33,22 +33,22 @@ const CosmeticDentistryIcon = (props: React.SVGProps<SVGSVGElement>) => (
 
 
 export const navLinks = [
-  { href: '#', label: 'Home' },
+  { href: '/', label: 'Home' },
   { href: '#services', label: 'Services', subLinks: [
-    {href: '#', label: 'All Services'},
-    {href: '#', label: 'General Dentistry'},
-    {href: '#', label: 'Dental Surgery'},
+    {href: '#services-all', label: 'All Services'},
+    {href: '#services-general', label: 'General Dentistry'},
+    {href: '#services-surgery', label: 'Dental Surgery'},
   ]},
   { href: '#dentists', label: 'Doctors', subLinks: [
-    {href: '#', label: 'Our Doctors'},
-    {href: '#', label: 'Doctor Profiles'},
+    {href: '#doctors-all', label: 'Our Doctors'},
+    {href: '#doctors-profiles', label: 'Doctor Profiles'},
   ]},
   { href: '#news', label: 'Blog', subLinks: [
-    {href: '#', label: 'Blog Grid'},
-    {href: '#', label: 'Blog Post'},
+    {href: '#blog-grid', label: 'Blog Grid'},
+    {href: '#blog-post', label: 'Blog Post'},
   ] },
-  { href: '#', label: 'Shop' },
-  { href: '#', label: 'Pages' },
+  { href: '#shop', label: 'Shop' },
+  { href: '#pages', label: 'Pages' },
 ];
 
 export const services = [

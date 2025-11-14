@@ -36,7 +36,7 @@ export default function BookingPage() {
       return;
     }
 
-    const formattedDate = format(date, 'PPP');
+    const formattedDate = date ? format(date, 'PPP') : 'Not selected';
     const intro = "I'd like to book a dental service with the following details:";
     const bookingDetails = [
       `*Name*: ${name}`,
@@ -99,19 +99,21 @@ export default function BookingPage() {
                     />
                   </div>
                   
-                  <Select onValueChange={setService} value={service}>
-                    <SelectTrigger className="h-12 text-base data-[placeholder]:text-muted-foreground pl-10">
-                       <BriefcaseMedical className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                      <SelectValue placeholder="Select a service" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      {services.map((service, index) => (
-                        <SelectItem key={index} value={service.title}>
-                          {service.title}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
+                  <div className="relative">
+                    <BriefcaseMedical className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground z-10" />
+                    <Select onValueChange={setService} value={service}>
+                      <SelectTrigger className="h-12 text-base data-[placeholder]:text-muted-foreground pl-10">
+                        <SelectValue placeholder="Select a service" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {services.map((service, index) => (
+                          <SelectItem key={index} value={service.title}>
+                            {service.title}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </div>
 
 
                   <Popover>
@@ -170,5 +172,3 @@ export default function BookingPage() {
     </>
   );
 }
-
-    

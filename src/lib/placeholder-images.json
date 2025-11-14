@@ -117,7 +117,7 @@
     {
       "id": "gallery-6",
       "description": "Close-up of a smiling mouth.",
-      "imageUrl": "https://images.unsplash.com/photo-1629425943449-b3a4a7541e26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZW50YWwlMjBzbWlsZXxlbnwwfHx8fDE3NjMyODQzODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1588776813941-dcf9c55e84d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8ZGVudGFsfGVufDB8fHx8MTc2MzEwODM0MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dental smile"
     },
     {
@@ -131,6 +131,42 @@
       "description": "A child at the dentist.",
       "imageUrl": "https://images.unsplash.com/photo-1602738328654-57ab3b379744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlsZCUyMGRlbnRpc3R8ZW58MHx8fHwxNzYzMjg0NDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "child dentist"
+    },
+    {
+      "id": "gallery-9",
+      "description": "A dentist showing a patient an x-ray.",
+      "imageUrl": "https://images.unsplash.com/photo-1619011799443-4e339b343c36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjB4LXJheXxlbnwwfHx8fDE3NjM0NDc5NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental x-ray"
+    },
+    {
+      "id": "gallery-10",
+      "description": "Close up on dental instruments.",
+      "imageUrl": "https://images.unsplash.com/photo-1625203348611-665162a4a35c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZW50YWwlMjBpbnN0cnVtZW50c3xlbnwwfHx8fDE3NjM0NDc5Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental instruments"
+    },
+    {
+      "id": "gallery-11",
+      "description": "Dental mold of teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1629904992520-2f3b9347898f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBtb2xkfGVufDB8fHx8MTc2MzQ0ODAwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental mold"
+    },
+    {
+      "id": "gallery-12",
+      "description": "A dental office waiting room.",
+      "imageUrl": "https://images.unsplash.com/photo-1631217871322-8d2051609a43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBvZmZpY2V8ZW58MHx8fHwxNzYzNDQ4MDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental office"
+    },
+    {
+      "id": "gallery-13",
+      "description": "Woman flossing her teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1631515243349-e0a599020915?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbG9zc2luZ3xlbnwwfHx8fDE3NjM0NDgwNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flossing teeth"
+    },
+    {
+      "id": "gallery-14",
+      "description": "Woman brushing her teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1590439433682-00486a45e638?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicnVzaGluZyUyMHRlZXRofGVufDB8fHx8fDE3NjM0NDgwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brushing teeth"
     }
   ]
 }

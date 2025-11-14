@@ -3,7 +3,7 @@
     {
       "id": "hero-new-smile",
       "description": "A happy woman with a bright smile.",
-      "imageUrl": "https://images.unsplash.com/photo-1596414321659-0090a1953a1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzbWlsaW5nJTIwd29tYW4lMjBjbG9zZSUyMHVwfGVufDB8fHx8MTc2MzEwNjg1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/learncodewithrk/image/upload/v1763106829/Website%20assest/doctor_dental_hnrnlh.jpg",
       "imageHint": "woman smiling"
     },
     {
@@ -15,7 +15,7 @@
     {
       "id": "doctor-1",
       "description": "Portrait of Dr. Hanna Cover, a female dentist.",
-      "imageUrl": "https://images.unsplash.com/photo-1580281657527-828a2134c83e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmZW1hbGUlMjBkZW50aXN0fGVufDB8fHx8MTc2Mjg1MDI3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/learncodewithrk/image/upload/v1763106829/Website%20assest/doctor_dental_hnrnlh.jpg",
       "imageHint": "female dentist"
     },
     {

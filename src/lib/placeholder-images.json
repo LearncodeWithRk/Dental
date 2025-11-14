@@ -1,16 +1,16 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-dental-care",
-      "description": "A dentist showing a patient a dental model.",
-      "imageUrl": "https://images.unsplash.com/photo-1619451334901-b8833946c787?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZW50aXN0JTIwZXhwbGFpbmluZ3xlbnwwfHx8fDE3NjM0NDkwNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dentist patient"
+      "id": "hero-new-smile",
+      "description": "A happy woman with a bright smile brushing her teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1606821727334-a0f13a7b3986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmZW1hbGUlMjBicnVzaGluZyUyMHRlZXRoJTIwc21pbGluZ3xlbnwwfHx8fDE3NjM1MzI0ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman brushing"
     },
     {
-      "id": "services-doctor",
-      "description": "A smiling female dentist holding a dental tool.",
-      "imageUrl": "https://images.unsplash.com/photo-1629904990979-56a82a085d1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxGZW1hbGUlMjBkZW50aXN0JTIwc21pbGluZ3xlbnwwfHx8fDE3NjI4NTAyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dentist smiling"
+      "id": "about-patient-care",
+      "description": "A dentist and a happy patient giving thumbs up.",
+      "imageUrl": "https://images.unsplash.com/photo-1629904999889-c4a75b4533b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50aXN0JTIwd2l0aCUyMHBhdGllbnQlMjBzbWlsaW5nfGVufDB8fHx8MTc2MzUzMjU4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist patient"
     },
     {
       "id": "doctor-1",
@@ -53,12 +53,6 @@
       "description": "A person's teeth after a whitening procedure.",
       "imageUrl": "https://images.unsplash.com/photo-1596736025255-9773a45c38c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aGl0ZSUyMHRlZXRoJTIwc21pbGV8ZW58MHx8fHwxNzYzNDQ3Nzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "white teeth"
-    },
-    {
-      "id": "about-equipment",
-      "description": "Modern dental equipment in a clinic.",
-      "imageUrl": "https://images.unsplash.com/photo-1588776814546-da631a743938?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBlcXVpcG1lbnR8ZW58MHx8fHwxNzYzNDQ4MDEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dental equipment"
     },
     {
       "id": "news-1",

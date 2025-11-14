@@ -13,7 +13,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 215 25% 27%;
 
-    --primary: 199 100% 47%; /* #00aeef */
+    --primary: 197 98% 49%; /* #03a9f4 */
     --primary-foreground: 0 0% 100%;
 
     --secondary: 210 29% 24%; /* #2c3e50 */
@@ -22,7 +22,7 @@
     --muted: 210 22% 94%; /* #e9ecef */
     --muted-foreground: 215 17% 49%; /* #707a83 */
 
-    --accent: 165 63% 45%; /* #27d09c */
+    --accent: 197 98% 49%; /* #03a9f4 - Same as primary for this design */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
@@ -30,7 +30,7 @@
 
     --border: 214 20% 91%; /* #dee2e6 */
     --input: 212 24% 84%;
-    --ring: 199 100% 47%;
+    --ring: 197 98% 49%;
     
     --radius: 0.5rem;
   }
@@ -42,19 +42,19 @@
     --card-foreground: 210 20% 98%;
     --popover: 220 23% 11%;
     --popover-foreground: 210 20% 98%;
-    --primary: 199 100% 47%;
+    --primary: 197 98% 49%;
     --primary-foreground: 0 0% 100%;
     --secondary: 210 29% 24%;
     --secondary-foreground: 0 0% 100%;
     --muted: 215 14% 34%;
     --muted-foreground: 215 17% 49%;
-    --accent: 165 63% 45%;
+    --accent: 197 98% 49%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
     --border: 215 14% 34%;
     --input: 215 14% 34%;
-    --ring: 199 100% 47%;
+    --ring: 197 98% 49%;
   }
 }
 

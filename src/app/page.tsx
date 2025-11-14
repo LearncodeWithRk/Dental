@@ -6,7 +6,6 @@ import About from '@/components/sections/about';
 import Dentists from '@/components/sections/dentists';
 import Testimonials from '@/components/sections/testimonials';
 import News from '@/components/sections/news';
-import ContactCta from '@/components/sections/contact-cta';
 import Faq from '@/components/sections/faq';
 
 
@@ -16,10 +15,9 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <Services />
         <About />
+        <Services />
         <Dentists />
-        <ContactCta />
         <Testimonials />
         <News />
         <Faq />

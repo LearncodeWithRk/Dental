@@ -1,36 +1,53 @@
 import { services } from '@/lib/data';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Button } from '../ui/button';
-import { ArrowRight } from 'lucide-react';
+import { Card, CardContent } from '@/components/ui/card';
+import { cn } from '@/lib/utils';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+
+const serviceColors = [
+    'bg-secondary',
+    'bg-red-500',
+    'bg-teal-400',
+    'bg-blue-400',
+];
 
 export default function Services() {
+  const doctorImage = PlaceHolderImages.find(img => img.id === 'services-doctor');
+  
   return (
-    <section id="services" className="py-12 md:py-24 bg-muted/40">
+    <section id="services" className="py-12 md:py-24 bg-white">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center max-w-2xl mx-auto mb-10 md:mb-16">
-          <p className="text-sm font-semibold text-primary tracking-widest uppercase">Our Services</p>
-          <h2 className="text-3xl md:text-4xl font-bold mt-2">Explore Our Dental Services</h2>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {services.map((service, index) => (
-            <Card 
-              key={service.title} 
-              className="text-center transition-all duration-300 hover:shadow-xl bg-card"
-            >
-              <CardHeader className="items-center">
-                <div className="p-4 rounded-full bg-primary/10 text-primary">
-                  <service.icon className="h-8 w-8" />
-                </div>
-              </CardHeader>
-              <CardContent>
-                <CardTitle className="mb-2 text-lg">{service.title}</CardTitle>
-                <p className="text-sm text-muted-foreground">{service.description}</p>
-                <Button variant="ghost" size="sm" className="mt-4 text-primary hover:bg-primary/10">
-                  Read More <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
-              </CardContent>
-            </Card>
-          ))}
+        <div className="grid md:grid-cols-2 gap-16 items-center">
+            <div className="relative">
+                {doctorImage && (
+                    <Image 
+                        src={doctorImage.imageUrl}
+                        alt={doctorImage.description}
+                        width={500}
+                        height={600}
+                        className="rounded-lg object-cover"
+                        data-ai-hint={doctorImage.imageHint}
+                    />
+                )}
+            </div>
+            <div className="grid grid-cols-2 gap-4">
+                {services.slice(0, 4).map((service, index) => (
+                    <Card 
+                    key={service.title} 
+                    className={cn(
+                        "text-center transition-all duration-300 hover:shadow-xl p-6 flex flex-col items-center justify-center h-48 rounded-lg",
+                        serviceColors[index % serviceColors.length]
+                    )}
+                    >
+                    <CardContent className="p-0">
+                        <div className="text-white mb-2">
+                        <service.icon className="h-10 w-10 mx-auto" strokeWidth={1.5} />
+                        </div>
+                        <h3 className="font-semibold text-white uppercase tracking-wider">{service.title}</h3>
+                    </CardContent>
+                    </Card>
+                ))}
+            </div>
         </div>
       </div>
     </section>

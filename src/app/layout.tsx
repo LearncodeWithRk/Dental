@@ -11,8 +11,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'DentaCare - Your Smile, Our Priority',
-  description: 'World class dental facilities designed for you.',
+  title: 'Dentalcare - Professional Dental Care',
+  description: 'We\'re the best in modern dentistry.',
 };
 
 export default function RootLayout({

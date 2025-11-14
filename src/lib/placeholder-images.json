@@ -2,38 +2,80 @@
   "placeholderImages": [
     {
       "id": "hero-doctor",
-      "description": "A friendly female dentist smiling.",
-      "imageUrl": "https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxGZW1hbGUlMjBkZW50aXN0JTIwc21pbGluZ3xlbnwwfHx8fDE3NjI4NTAyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A female patient having her teeth checked by a dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1593026330928-6a4d6b63529a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZW50aXN0JTIwY2hlY2t1cHxlbnwwfHx8fDE3NjI4NTMwNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist checkup"
+    },
+    {
+      "id": "services-doctor",
+      "description": "A smiling female dentist holding a dental tool.",
+      "imageUrl": "https://images.unsplash.com/photo-1629904990979-56a82a085d1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxGZW1hbGUlMjBkZW50aXN0JTIwc21pbGluZ3xlbnwwfHx8fDE3NjI4NTAyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dentist smiling"
     },
     {
       "id": "doctor-1",
-      "description": "Portrait of Dr. Evelyn Reed, a female dentist.",
-      "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da60710?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMGZlbWFsZSUyMGRlbnRpc3R8ZW58MHx8fHwxNzYyODUwMzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dentist portrait"
+      "description": "Portrait of Dr. Hanna Cover, a female dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1580281657527-47f249e8f4df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb3J0cmFpdCUyMG9mJTIwYSUyMGZlbWFsZSUyMGRlbnRpc3R8ZW58MHx8fHwxNzYyODUwMzI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female dentist"
     },
     {
       "id": "doctor-2",
-      "description": "Portrait of Dr. Samuel Chen, a male dentist.",
-      "imageUrl": "https://images.unsplash.com/photo-1596244499033-0391d4bf1d8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMG1hbGUlMjBkZW50aXN0fGVufDB8fHx8MTc2Mjg1MDM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dentist portrait"
+      "description": "Portrait of Dr. Jeffrey John, a male dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1628899889422-3a3642344849?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb3J0cmFpdCUyMG9mJTIwYSUyMG1hbGUlMjBkZW50aXN0fGVufDB8fHx8MTc2Mjg1MDM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male dentist"
     },
     {
       "id": "doctor-3",
-      "description": "Portrait of Dr. Maria Garcia, a female pediatric dentist.",
-      "imageUrl": "https://images.unsplash.com/photo-1606812894174-47406f4f4b93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMG9mJTIwYSUyMGZlbWFsZSUyMHBlZGlhdHJpYyUyMGRlbnRpc3R8ZW58MHx8fHwxNzYyODUwNDM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pediatric dentist"
+      "description": "Portrait of Dr. Andrew Payne, a male dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1550831107-1553da8c8464?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwb3J0cmFpdCUyMG9mJTIwYSUyMG1hbGUlMjBkZW50aXN0fGVufDB8fHx8MTc2Mjg1MDM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male dentist"
     },
     {
-      "id": "booking-doctors",
-      "description": "A female dentist examining a patient's teeth.",
-      "imageUrl": "https://images.unsplash.com/photo-1617393479109-c45426189b43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50aXN0JTIwZXhhbWluaW5nJTIwcGF0aWVudCUyMHJvb218ZW58MHx8fHwxNzYyODUwNTM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "dentist examining"
-    },
-    {
-      "id": "testimonial-patient",
-      "description": "A happy patient smiling, showing their teeth.",
+      "id": "testimonial-patient-1",
+      "description": "Portrait of a happy male patient.",
       "imageUrl": "https://images.unsplash.com/photo-1610696894472-c2c545b7367c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHBhdGllbnQlMjBzbWlsaW5nfGVufDB8fHx8MTc2Mjg1MDU4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy patient"
+    },
+    {
+      "id": "testimonial-patient-2",
+      "description": "Portrait of a happy female patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1589390623239-6893667c357e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXBweSUyMGZlbWFsZSUyMHBhdGllbnQlMjBzbWlsaW5nfGVufDB8fHx8MTc2MzQ0NzY5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy patient"
+    },
+    {
+      "id": "testimonial-before",
+      "description": "A person's teeth before a whitening procedure.",
+      "imageUrl": "https://images.unsplash.com/photo-1606830863992-5643497b7a66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5ZWxsb3clMjB0ZWV0aHxlbnwwfHx8fDE3NjM0NDc3NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow teeth"
+    },
+    {
+      "id": "testimonial-after",
+      "description": "A person's teeth after a whitening procedure.",
+      "imageUrl": "https://images.unsplash.com/photo-1596736025255-9773a45c38c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aGl0ZSUyMHRlZXRoJTIwc21pbGV8ZW58MHx8fHwxNzYzNDQ3Nzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white teeth"
+    },
+    {
+      "id": "about-equipment",
+      "description": "Modern dental equipment in a clinic.",
+      "imageUrl": "https://images.unsplash.com/photo-1588776814546-da631a743938?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50YWwlMjBlcXVpcG1lbnR8ZW58MHx8fHwxNzYzNDQ4MDEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental equipment"
+    },
+    {
+      "id": "news-1",
+      "description": "Close up of gums bleeding.",
+      "imageUrl": "https://images.unsplash.com/photo-1628092795439-01e4a5009088?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibGVlZGluZyUyMGd1bXN8ZW58MHx8fHwxNzYzNDQ4NDc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bleeding gums"
+    },
+    {
+      "id": "news-2",
+      "description": "A dentist using a computer.",
+      "imageUrl": "https://images.unsplash.com/photo-1581093452819-8d1c798cce91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50aXN0JTIwdXNpbmclMjBjb21wdXRlcnxlbnwwfHx8fDE3NjM0NDg1MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentist computer"
+    },
+    {
+      "id": "news-3",
+      "description": "A smiling female patient in a dental chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1512484776495-a09d92e87c3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYXBweSUyMHBhdGllbnQlMjBpbiUyMGRlbnRhbCUyMGNoYWlyfGVufDB8fHx8MTc2MzQ0ODU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "happy patient"
     }
   ]

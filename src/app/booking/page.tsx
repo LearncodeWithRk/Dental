@@ -3,7 +3,7 @@
 
 import { useState } from 'react';
 import { format } from 'date-fns';
-import { Calendar as CalendarIcon, Phone, User, Mail, MessageSquare } from 'lucide-react';
+import { Calendar as CalendarIcon, Phone, User, Mail, MessageSquare, BriefcaseMedical } from 'lucide-react';
 
 import Footer from '@/components/footer';
 import Header from '@/components/header';
@@ -14,21 +14,24 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 import { Textarea } from '@/components/ui/textarea';
 import { cn } from '@/lib/utils';
 import { useToast } from '@/hooks/use-toast';
+import { services } from '@/lib/data';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 
 export default function BookingPage() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [date, setDate] = useState<Date>();
+  const [service, setService] = useState('');
   const [message, setMessage] = useState('');
   const { toast } = useToast();
 
   const handleWhatsAppBooking = () => {
-    if (!name || !email || !phone || !date) {
+    if (!name || !email || !phone || !date || !service) {
       toast({
         variant: 'destructive',
         title: 'Missing Information',
-        description: 'Please fill out your name, email, phone, and select a date.',
+        description: 'Please fill out your name, email, phone, select a date and a service.',
       });
       return;
     }
@@ -39,8 +42,9 @@ export default function BookingPage() {
       `*Name*: ${name}`,
       `*Email*: ${email}`,
       `*Phone*: ${phone}`,
+      `*Service*: ${service}`,
       `*Preferred Date*: ${formattedDate}`,
-      message ? `*Service/Message*: ${message}` : '',
+      message ? `*Additional Message*: ${message}` : '',
     ]
       .filter(Boolean)
       .join('\n');
@@ -94,17 +98,32 @@ export default function BookingPage() {
                       onChange={(e) => setPhone(e.target.value)}
                     />
                   </div>
+                  
+                  <Select onValueChange={setService} value={service}>
+                    <SelectTrigger className="h-12 text-base data-[placeholder]:text-muted-foreground pl-10">
+                       <BriefcaseMedical className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                      <SelectValue placeholder="Select a service" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {services.map((service, index) => (
+                        <SelectItem key={index} value={service.title}>
+                          {service.title}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+
 
                   <Popover>
                     <PopoverTrigger asChild>
                       <Button
                         variant={'outline'}
                         className={cn(
-                          'w-full justify-start text-left font-normal h-12',
+                          'w-full justify-start text-left font-normal h-12 pl-10',
                           !date && 'text-muted-foreground'
                         )}
                       >
-                        <CalendarIcon className="mr-2 h-4 w-4" />
+                        <CalendarIcon className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
                         {date ? format(date, 'PPP') : <span>Pick a date</span>}
                       </Button>
                     </PopoverTrigger>
@@ -116,7 +135,7 @@ export default function BookingPage() {
                   <div className="relative">
                     <MessageSquare className="absolute left-3 top-4 h-5 w-5 text-muted-foreground" />
                     <Textarea
-                      placeholder="What service are you interested in?"
+                      placeholder="Additional message (optional)"
                       rows={4}
                       className="pl-10"
                       value={message}
@@ -151,3 +170,5 @@ export default function BookingPage() {
     </>
   );
 }
+
+    

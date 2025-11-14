@@ -45,7 +45,7 @@
     {
       "id": "testimonial-before",
       "description": "A person's teeth before a whitening procedure.",
-      "imageUrl": "https://images.unsplash.com/photo-1606830863992-5643497b7a66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx5ZWxsb3clMjB0ZWV0aHxlbnwwfHx8fDE3NjM0NDc3NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZW50YWwlMjB8ZW58MHx8fHwxNzYzMTEzNDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "yellow teeth"
     },
     {
@@ -101,6 +101,36 @@
       "description": "A dental clinic's modern equipment.",
       "imageUrl": "https://images.unsplash.com/photo-1758205307783-f31fe8499814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZW50YWwlMjBlcXVpcG1lbnR8ZW58MHx8fHwxNzYzMDI1OTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dental equipment"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Smiling woman with perfect teeth.",
+      "imageUrl": "https://images.unsplash.com/photo-1628836332770-90923a41160a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJmZWN0JTIwdGVldGglMjBzbWlsZXxlbnwwfHx8fDE3NjMyODQzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfect smile"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Dentist working on a patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZW50aXN0cnl8ZW58MHx8fHwxNzYzMTk2OTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dentistry work"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Close-up of a smiling mouth.",
+      "imageUrl": "https://images.unsplash.com/photo-1629425943449-b3a4a7541e26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZW50YWwlMjBzbWlsZXxlbnwwfHx8fDE3NjMyODQzODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dental smile"
+    },
+    {
+      "id": "gallery-7",
+      "description": "A female dentist smiling.",
+      "imageUrl": "https://images.unsplash.com/photo-1622253692010-333f2da60710?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZW50aXN0fGVufDB8fHx8fDE3NjMyODQ0NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female dentist"
+    },
+    {
+      "id": "gallery-8",
+      "description": "A child at the dentist.",
+      "imageUrl": "https://images.unsplash.com/photo-1602738328654-57ab3b379744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlsZCUyMGRlbnRpc3R8ZW58MHx8fHwxNzYzMjg0NDg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child dentist"
     }
   ]
 }

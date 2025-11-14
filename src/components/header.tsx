@@ -9,6 +9,9 @@ import { navLinks, socialLinks } from '@/lib/data';
 import {
   Sheet,
   SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
   SheetTrigger,
   SheetClose
 } from '@/components/ui/sheet';
@@ -102,6 +105,12 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right" className="w-full h-full bg-secondary text-white p-0">
+                <SheetHeader>
+                  <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
+                  <SheetDescription className="sr-only">
+                    A list of navigation links for the site.
+                  </SheetDescription>
+                </SheetHeader>
                 <div className='flex justify-between items-center p-4 border-b border-white/20'>
                     <Logo dark />
                      <SheetClose asChild>

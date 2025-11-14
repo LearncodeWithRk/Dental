@@ -1,6 +1,10 @@
 import Header from '@/components/header';
 import Hero from '@/components/sections/hero';
 import About from '@/components/sections/about';
+import Services from '@/components/sections/services';
+import Dentists from '@/components/sections/dentists';
+import News from '@/components/sections/news';
+import Faq from '@/components/sections/faq';
 
 
 export default function Home() {
@@ -10,6 +14,10 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <About />
+        <Services />
+        <Dentists />
+        <News />
+        <Faq />
       </main>
     </div>
   );

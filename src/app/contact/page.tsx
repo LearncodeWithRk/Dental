@@ -13,8 +13,13 @@ import Image from "next/image";
 import { Mail, MessageSquare, User } from "lucide-react";
 import { useToast } from '@/hooks/use-toast';
 
-
-export default function ContactPage() {
+// We are defining and accepting the props but not using them.
+// This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
+type ContactPageProps = {
+  params: Record<string, string>;
+  searchParams: Record<string, string | string[] | undefined>;
+};
+export default function ContactPage(props: ContactPageProps) {
   const headerImage = PlaceHolderImages.find(img => img.id === 'about-header');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');

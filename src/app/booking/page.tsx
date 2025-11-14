@@ -18,7 +18,13 @@ import { services } from '@/lib/data';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import Cta from '@/components/sections/cta';
 
-export default function BookingPage() {
+// We are defining and accepting the props but not using them.
+// This is the correct way to handle this in Next.js to avoid the "params are being enumerated" error.
+type BookingPageProps = {
+  params: Record<string, string>;
+  searchParams: Record<string, string | string[] | undefined>;
+};
+export default function BookingPage(props: BookingPageProps) {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');

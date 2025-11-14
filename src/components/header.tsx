@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, Mail, MapPin } from 'lucide-react';
+import { Menu, Mail, MapPin, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Logo from '@/components/logo';
 import { navLinks, socialLinks } from '@/lib/data';
@@ -10,15 +10,9 @@ import {
   Sheet,
   SheetContent,
   SheetTrigger,
+  SheetClose
 } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
-
 
 const TopBar = () => (
     <div className="bg-secondary text-secondary-foreground text-sm py-2">
@@ -63,7 +57,7 @@ export default function Header() {
           key={link.href}
           href={link.href}
           onClick={() => isMobileMenuOpen && setIsMobileMenuOpen(false)}
-          className="hover:text-primary transition-colors"
+          className="hover:text-primary transition-colors text-2xl"
         >
           {link.label}
         </Link>
@@ -83,7 +77,17 @@ export default function Header() {
         </Link>
         
         <div className="hidden lg:flex items-center gap-8">
-          <NavLinks />
+            <nav className={cn('flex items-center gap-6 text-sm font-semibold uppercase')}>
+                {navLinks.map((link) => (
+                    <Link
+                    key={link.href}
+                    href={link.href}
+                    className="hover:text-primary transition-colors"
+                    >
+                    {link.label}
+                    </Link>
+                ))}
+            </nav>
           <Button variant="outline" className="border-white text-white hover:bg-white hover:text-secondary rounded-full">
             <Link href="/booking">View Schedule</Link>
           </Button>
@@ -97,13 +101,19 @@ export default function Header() {
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] bg-secondary text-white">
-              <div className="p-6">
-                <Logo dark />
-              </div>
-              <div className="mt-8 flex flex-col gap-6 px-6">
-                <NavLinks className="flex-col items-start gap-6" />
-                <Button asChild className="w-full" variant="primary">
+            <SheetContent side="right" className="w-full h-full bg-secondary text-white p-0">
+                <div className='flex justify-between items-center p-4 border-b border-white/20'>
+                    <Logo dark />
+                     <SheetClose asChild>
+                        <Button variant="ghost" size="icon">
+                            <X className="h-6 w-6" />
+                            <span className="sr-only">Close menu</span>
+                        </Button>
+                    </SheetClose>
+                </div>
+              <div className="mt-8 flex flex-col items-center justify-center gap-6 px-6 h-[calc(100vh-100px)]">
+                <NavLinks className="flex-col items-center gap-8" />
+                <Button asChild className="w-full max-w-xs mt-8" variant="primary" size="lg">
                   <Link href="/booking" onClick={() => setIsMobileMenuOpen(false)}>View Schedule</Link>
                 </Button>
               </div>

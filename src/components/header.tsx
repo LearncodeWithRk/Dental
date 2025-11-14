@@ -23,7 +23,7 @@ const TopBar = () => (
             <div className="flex items-center gap-6">
                 <div className='flex items-center gap-2'>
                     <MapPin className='h-4 w-4 text-primary'/>
-                    <span>95 Brooklyn, New York 11213, US</span>
+                    <span>New York</span>
                 </div>
                 <div className='flex items-center gap-2'>
                     <Mail className='h-4 w-4 text-primary'/>

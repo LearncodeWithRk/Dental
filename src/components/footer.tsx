@@ -16,7 +16,7 @@ const quickLinks = [
 const contactInfo = [
     { icon: Phone, text: '+1 234 567 890', href: 'tel:+1234567890' },
     { icon: Mail, text: 'contact@trusmile.com', href: 'mailto:contact@trusmile.com' },
-    { icon: MapPin, text: '95 Brooklyn, New York 11213, US', href: '#' },
+    { icon: MapPin, text: 'New York', href: '#' },
 ];
 
 export default function Footer() {

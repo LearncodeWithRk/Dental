@@ -27,24 +27,14 @@ const DentalSurgeryIcon = (props: React.SVGProps<SVGSVGElement>) => (
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" {...props}><path d="M6 16v-1.42a2 2 0 0 1 1.05-1.78l8-4.58a2 2 0 0 1 2.9 1.78V16"/><path d="M6 16v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2"/><path d="M6 16h12"/><path d="M17 16l-1-9-4 2.5-4-2.5-1 9"/><path d="M4 11h16"/><path d="M9 3a1 1 0 1 0 0 2 1 1 0 0 0 0-2z" fill="currentColor"/><path d="M14 3h2"/></svg>
 );
 
-
 export const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '#services', label: 'Services', subLinks: [
-    {href: '#services-all', label: 'All Services'},
-    {href: '#services-general', label: 'General Dentistry'},
-    {href: '#services-surgery', label: 'Dental Surgery'},
-  ]},
-  { href: '#dentists', label: 'Doctors', subLinks: [
-    {href: '#doctors-all', label: 'Our Doctors'},
-    {href: '#doctors-profiles', label: 'Doctor Profiles'},
-  ]},
-  { href: '#news', label: 'Blog', subLinks: [
-    {href: '#blog-grid', label: 'Blog Grid'},
-    {href: '#blog-post', label: 'Blog Post'},
-  ] },
-  { href: '#shop', label: 'Shop' },
-  { href: '#pages', label: 'Pages' },
+  { href: '/about', label: 'About' },
+  { href: '/services', label: 'Services' },
+  { href: '/gallery', label: 'Gallery' },
+  { href: '/testimonials', label: 'Testimonials' },
+  { href: '/faq', label: 'FAQ' },
+  { href: '/contact', label: 'Contact' },
 ];
 
 export const services = [

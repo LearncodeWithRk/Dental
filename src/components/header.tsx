@@ -2,10 +2,10 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
+import { Menu, Mail, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Logo from '@/components/logo';
-import { navLinks, socialLinks } from '@/lib/data.tsx';
+import { navLinks, socialLinks } from '@/lib/data';
 import {
   Sheet,
   SheetContent,
@@ -59,29 +59,14 @@ export default function Header() {
   const NavLinks = ({ className }: { className?: string }) => (
     <nav className={cn('flex items-center gap-6 text-sm font-semibold uppercase', className)}>
       {navLinks.map((link) => (
-         link.subLinks ? (
-            <DropdownMenu key={link.label}>
-                <DropdownMenuTrigger className="flex items-center gap-1 hover:text-primary transition-colors focus:outline-none">
-                    {link.label}
-                </DropdownMenuTrigger>
-                <DropdownMenuContent>
-                    {link.subLinks.map(subLink => (
-                         <DropdownMenuItem key={subLink.href} asChild>
-                            <Link href={subLink.href}>{subLink.label}</Link>
-                         </DropdownMenuItem>
-                    ))}
-                </DropdownMenuContent>
-            </DropdownMenu>
-         ) : (
-            <Link
-            key={link.href}
-            href={link.href}
-            onClick={() => isMobileMenuOpen && setIsMobileMenuOpen(false)}
-            className="hover:text-primary transition-colors"
-          >
-            {link.label}
-          </Link>
-         )
+        <Link
+          key={link.href}
+          href={link.href}
+          onClick={() => isMobileMenuOpen && setIsMobileMenuOpen(false)}
+          className="hover:text-primary transition-colors"
+        >
+          {link.label}
+        </Link>
       ))}
     </nav>
   );
@@ -100,7 +85,7 @@ export default function Header() {
         <div className="hidden lg:flex items-center gap-8">
           <NavLinks />
           <Button variant="outline" className="border-white text-white hover:bg-white hover:text-secondary rounded-full">
-            <Link href="#booking">View Schedule</Link>
+            <Link href="/booking">View Schedule</Link>
           </Button>
         </div>
 
@@ -119,7 +104,7 @@ export default function Header() {
               <div className="mt-8 flex flex-col gap-6 px-6">
                 <NavLinks className="flex-col items-start gap-6" />
                 <Button asChild className="w-full" variant="primary">
-                  <Link href="#booking" onClick={() => setIsMobileMenuOpen(false)}>View Schedule</Link>
+                  <Link href="/booking" onClick={() => setIsMobileMenuOpen(false)}>View Schedule</Link>
                 </Button>
               </div>
             </SheetContent>

@@ -11,11 +11,11 @@ export default function Services() {
             <div className='max-w-xl'>
                  <h2 className="text-3xl md:text-4xl font-bold text-secondary">Our Services</h2>
                  <p className="mt-2 text-muted-foreground">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit velit, sapien habitant integer senectus malesuada ac.
+                    We offer a comprehensive range of dental services to ensure your smile is healthy and beautiful.
                  </p>
             </div>
             <Button asChild size="lg" className='mt-4 md:mt-0'>
-                <Link href="#booking">Book an Appointment</Link>
+                <Link href="/booking">Book an Appointment</Link>
             </Button>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -27,10 +27,10 @@ export default function Services() {
                 </div>
                 <h3 className="text-xl font-bold text-secondary mb-2">{service.title}</h3>
                 <p className="text-muted-foreground mb-4 text-sm h-12">
-                    Lorem ipsum dolor sit amet, diument consectetur adipiscing elit.
+                    Expert care and advanced techniques for your specific dental needs.
                 </p>
                 <Button variant="link" asChild className='text-primary'>
-                    <Link href="#">Learn More</Link>
+                    <Link href="/services">Learn More</Link>
                 </Button>
               </CardContent>
             </Card>

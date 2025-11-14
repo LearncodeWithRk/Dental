@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "../ui/button";
+import Link from "next/link";
 
 export default function About() {
     const aboutImage = PlaceHolderImages.find(img => img.id === 'about-patient-care');
@@ -40,7 +41,9 @@ export default function About() {
                         <p className="mt-4 text-muted-foreground">
                             Our best-in-class dental innovation, and in particular our proceeding with an expert training program for every one of the individuals from our dental group has a noteworthy influence in achieving that objective.
                         </p>
-                        <Button className="mt-6" size="lg">Read More</Button>
+                        <Button asChild className="mt-6" size="lg">
+                            <Link href="/about">Read More</Link>
+                        </Button>
                     </div>
                 </div>
 

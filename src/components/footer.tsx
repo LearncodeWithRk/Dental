@@ -6,11 +6,12 @@ import { socialLinks } from '@/lib/data';
 import { Mail, MapPin, Phone } from 'lucide-react';
 
 const quickLinks = [
-    { href: '#about', label: 'About Us' },
-    { href: '#services', label: 'Services' },
-    { href: '#dentists', label: 'Doctors' },
-    { href: '#faq', label: 'FAQ' },
-    { href: '#booking', label: 'Appointment' },
+    { href: '/about', label: 'About Us' },
+    { href: '/services', label: 'Services' },
+    { href: '/gallery', label: 'Gallery' },
+    { href: '/faq', label: 'FAQ' },
+    { href: '/booking', label: 'Appointment' },
+    { href: '/contact', label: 'Contact Us' },
 ];
 
 const contactInfo = [
@@ -76,10 +77,14 @@ export default function Footer() {
           </div>
 
         </div>
-      </div>
-      <div className="bg-black/20 py-4">
-        <div className="container mx-auto px-4 md:px-6 text-center text-sm text-white/60">
-          <p>&copy; {new Date().getFullYear()} TRUSMILE. All Rights Reserved.</p>
+        <div className="mt-12 border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-sm text-white/60 text-center md:text-left">
+              &copy; {new Date().getFullYear()} TRUSMILE. All Rights Reserved.
+            </p>
+            <div className="flex gap-4">
+                <Link href="/privacy" className="text-sm text-white/60 hover:text-primary">Privacy Policy</Link>
+                <Link href="/terms" className="text-sm text-white/60 hover:text-primary">Terms of Service</Link>
+            </div>
         </div>
       </div>
     </footer>

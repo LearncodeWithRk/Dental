@@ -1,0 +1,46 @@
+import Footer from "@/components/footer";
+import Header from "@/components/header";
+import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+
+const galleryImages = [
+    'testimonial-before',
+    'testimonial-after',
+    'doctor-1',
+    'doctor-2',
+    'doctor-3',
+    'about-patient-care',
+    'news-1',
+    'news-2',
+    'news-3'
+];
+
+export default function GalleryPage() {
+  return (
+    <>
+      <Header />
+      <main>
+        <div className="py-12 md:py-24 bg-background">
+          <div className="container mx-auto px-4 md:px-6 text-center">
+            <h1 className="text-4xl md:text-6xl font-bold text-secondary">Before & After Gallery</h1>
+            <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">See the amazing transformations of our happy patients.</p>
+          </div>
+        </div>
+        <div className="container mx-auto px-4 md:px-6 py-12">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                {galleryImages.map(id => {
+                    const img = PlaceHolderImages.find(p => p.id === id);
+                    if (!img) return null;
+                    return (
+                        <div key={id} className="w-full h-80 relative rounded-lg overflow-hidden">
+                            <Image src={img.imageUrl} alt={img.description} fill className="object-cover" data-ai-hint={img.imageHint} />
+                        </div>
+                    )
+                })}
+            </div>
+        </div>
+      </main>
+      <Footer />
+    </>
+  );
+}

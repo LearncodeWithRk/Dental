@@ -24,7 +24,7 @@ export default function Cta() {
             Your smile is our priority. Contact us to book your appointment and let us take care of your dental health. We are here to help you achieve a healthy and beautiful smile.
           </p>
           <Button asChild size="lg" className="mt-8 bg-primary hover:bg-primary/90 text-primary-foreground">
-            <Link href="#">Book an Appointment</Link>
+            <Link href="/booking">Book an Appointment</Link>
           </Button>
         </div>
       </div>

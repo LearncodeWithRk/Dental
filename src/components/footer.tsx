@@ -9,7 +9,6 @@ const quickLinks = [
     { href: '/about', label: 'About Us' },
     { href: '/services', label: 'Services' },
     { href: '/gallery', label: 'Gallery' },
-    { href: '/faq', label: 'FAQ' },
     { href: '/booking', label: 'Appointment' },
     { href: '/contact', label: 'Contact Us' },
 ];

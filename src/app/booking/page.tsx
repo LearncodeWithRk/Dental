@@ -37,15 +37,6 @@ export default function BookingPage() {
     <>
       <Header />
       <main>
-        <div className="py-12 md:py-24 bg-background">
-          <div className="container mx-auto px-4 md:px-6 text-center">
-            <h1 className="text-4xl md:text-6xl font-bold text-secondary">Book an Appointment</h1>
-            <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
-              Ready to schedule your visit? Fill out the form below or contact us via WhatsApp.
-            </p>
-          </div>
-        </div>
-
         <div className="container mx-auto px-4 md:px-6 py-12">
           <div className="max-w-2xl mx-auto">
             <div className="grid grid-cols-1 gap-12">

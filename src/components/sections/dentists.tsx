@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { doctors } from '@/lib/data';
+import { doctors } from '@/lib/data.tsx';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '../ui/button';
 import Link from 'next/link';

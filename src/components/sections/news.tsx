@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { newsArticles } from '@/lib/data';
+import { newsArticles } from '@/lib/data.tsx';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '../ui/button';

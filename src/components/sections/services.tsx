@@ -1,4 +1,4 @@
-import { services } from '@/lib/data';
+import { services } from '@/lib/data.tsx';
 import { Card, CardContent } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';

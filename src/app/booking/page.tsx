@@ -121,7 +121,7 @@ export default function BookingPage() {
                       <Button
                         variant={'outline'}
                         className={cn(
-                          'w-full justify-start text-left font-normal h-12 pl-10',
+                          'w-full justify-start text-left font-normal h-12 pl-10 relative',
                           !date && 'text-muted-foreground'
                         )}
                       >

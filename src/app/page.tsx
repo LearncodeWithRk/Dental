@@ -5,6 +5,7 @@ import Services from '@/components/sections/services';
 import Dentists from '@/components/sections/dentists';
 import Faq from '@/components/sections/faq';
 import Cta from '@/components/sections/cta';
+import Footer from '@/components/footer';
 
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
         <Faq />
         <Cta />
       </main>
+      <Footer />
     </div>
   );
 }

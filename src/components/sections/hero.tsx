@@ -50,7 +50,7 @@ export default function Hero() {
                     <Phone className="h-10 w-10 text-primary" />
                     <div>
                         <h3 className="font-bold text-lg">Emergency Service</h3>
-                        <p className="text-sm text-white/80">1-990-888-777</p>
+                        <p className="text-sm text-white/80">9599695872</p>
                     </div>
                      <ArrowRight className="h-6 w-6 ml-auto text-white/50" />
                 </div>

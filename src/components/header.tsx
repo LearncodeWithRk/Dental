@@ -80,7 +80,7 @@ export default function Header() {
                 ))}
             </nav>
           <Button variant="outline" className="border-white text-white hover:bg-white hover:text-secondary rounded-full">
-            <Link href="/booking">View Schedule</Link>
+            <Link href="/booking">Book an Appointment</Link>
           </Button>
         </div>
 
@@ -111,7 +111,7 @@ export default function Header() {
               <div className="mt-8 flex flex-col items-center justify-center gap-6 px-6 h-[calc(100vh-100px)]">
                 <NavLinks className="flex-col items-center gap-8" />
                 <Button asChild className="w-full max-w-xs mt-8" variant="primary" size="lg">
-                  <Link href="/booking" onClick={() => setIsMobileMenuOpen(false)}>View Schedule</Link>
+                  <Link href="/booking" onClick={() => setIsMobileMenuOpen(false)}>Book an Appointment</Link>
                 </Button>
               </div>
             </SheetContent>

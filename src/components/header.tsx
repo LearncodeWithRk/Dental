@@ -42,16 +42,7 @@ const TopBar = () => (
 )
 
 export default function Header() {
-  const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
   const NavLinks = ({ className }: { className?: string }) => (
     <nav className={cn('flex items-center gap-6 text-sm font-semibold uppercase', className)}>
@@ -69,10 +60,7 @@ export default function Header() {
   );
 
   return (
-    <header className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-300",
-        isScrolled ? 'bg-secondary' : 'bg-secondary/80 backdrop-blur-sm'
-      )}>
+    <header className="sticky top-0 z-50 w-full bg-secondary">
       <TopBar />
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6 text-white">
         <Link href="/">

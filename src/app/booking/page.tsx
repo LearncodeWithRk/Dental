@@ -93,18 +93,9 @@ export default function BookingPage() {
                             <Textarea placeholder="What service are you interested in?" rows={4} className="pl-10"/>
                         </div>
 
-                        <Button type="submit" size="lg" className="w-full">
-                            Send Request
-                        </Button>
                     </form>
-
-                     <div className="flex items-center my-6">
-                        <div className="flex-grow border-t border-muted"></div>
-                        <span className="flex-shrink mx-4 text-muted-foreground">OR</span>
-                        <div className="flex-grow border-t border-muted"></div>
-                    </div>
                     
-                    <Button asChild size="lg" className="w-full bg-green-500 hover:bg-green-600 text-white">
+                    <Button asChild size="lg" className="w-full bg-green-500 hover:bg-green-600 text-white mt-6">
                         <Link href="https://api.whatsapp.com/send?phone=919599695872&text=I'd%20like%20to%20book%20a%20dental%20service.">
                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 h-6 w-6"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91s-4.45-9.91-9.91-9.91zM17.47 14.38c-.29-.14-1.71-.84-1.97-.94-.27-.1-.46-.14-.66.14s-.74.94-.91 1.13c-.17.19-.34.21-.63.07s-1.22-.45-2.32-1.43c-.86-.76-1.44-1.71-1.6-2c-.17-.29 0-.46.14-.6s.29-.36.44-.54c.14-.17.19-.29.29-.48.1-.19.05-.38-.02-.52s-.66-1.58-.9-2.17c-.24-.58-.48-.5-.66-.5h-.6c-.19 0-.48.07-.74.31-.26.24-1 1-1 2.44s1.03 2.84 1.17 3.03c.14.19 2 3.19 4.86 4.26.68.29 1.22.46 1.63.58.61.19 1.17.16 1.62.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.1-.22-.16-.46-.29z"></path></svg>
                            Book via WhatsApp
